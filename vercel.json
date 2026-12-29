@@ -1,0 +1,6 @@
+{
+  "installCommand": "cd \"Apply Pink Theme Landing Page\" && npm install",
+  "buildCommand": "cd \"Apply Pink Theme Landing Page\" && npm run build",
+  "outputDirectory": "Apply Pink Theme Landing Page/dist",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
